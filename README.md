@@ -13,11 +13,11 @@ To initialize the game in your terminal:
 
 
 ## CONTROLS:
-W --------> Move forwards
-A --------> Rotate left
-S --------> Move backwards
-D --------> Rotate right
-Spacebar -> Shoot
+- **W** --------> Move forwards
+- **A** --------> Rotate left
+- **S** --------> Move backwards
+- **D** --------> Rotate right
+- **Spacebar** -> Shoot
 
 
 ## FEATURES:
